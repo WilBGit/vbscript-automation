@@ -1,0 +1,23 @@
+# VBScript Automation
+
+Practical Windows Script Host automation scripts with read-only defaults and bounded reporting.
+
+## Repository rules
+
+* Every script has a focused purpose, documentation, and a usage example.
+* `catalog.json` is the duplicate guard. Do not add an idea, title, slug, purpose, file, or content hash already present in the catalog.
+* Run `python3 tools/validate_catalog.py` before committing.
+* Scripts target Windows Script Host, do not modify files by default, and must document platform requirements.
+
+## Scripts
+
+`audit-windows-hosts-file.vbs` reads a Windows hosts file and reports line count, mappings, malformed lines, and duplicate host names. It never changes the hosts file or performs network requests.
+
+```text
+cscript //nologo .\\scripts\\audit-windows-hosts-file.vbs
+cscript //nologo .\\scripts\\audit-windows-hosts-file.vbs /file:C:\\Temp\\hosts
+```
+
+## Catalog
+
+See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

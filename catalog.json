@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "language": "VBScript",
+  "repository": "WilBGit/vbscript-automation",
+  "duplicate_policy": "Reject duplicate ids, slugs, normalized titles, normalized purposes, script paths, and SHA-256 hashes.",
+  "entries": [
+    {
+      "id": "vbs-20261212-001",
+      "slug": "audit-windows-hosts-file",
+      "title": "Audit Windows hosts file",
+      "purpose": "Read a Windows hosts file and report line, mapping, malformed-line, and duplicate-host counts without modifying the file or making network requests",
+      "script": "scripts/audit-windows-hosts-file.vbs",
+      "created_at": "2026-12-12",
+      "tags": [
+        "vbscript",
+        "windows",
+        "hosts-file",
+        "networking",
+        "diagnostics"
+      ],
+      "dedupe_key": "windows-hosts-file-audit",
+      "sha256": "33625e6c01c5dabb79e39d13080de8093303efa9a2ad4fb76fefeb087ff634dd"
+    }
+  ]
+}
