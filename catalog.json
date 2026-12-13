@@ -20,6 +20,23 @@
       ],
       "dedupe_key": "windows-hosts-file-audit",
       "sha256": "33625e6c01c5dabb79e39d13080de8093303efa9a2ad4fb76fefeb087ff634dd"
+    },
+    {
+      "id": "vbs-20261213-001",
+      "slug": "check-windows-battery-charge",
+      "title": "Check Windows battery charge",
+      "purpose": "Query local Windows battery charge levels and count low or unknown readings without changing power settings",
+      "script": "scripts/check-windows-battery-charge.vbs",
+      "created_at": "2026-12-13",
+      "tags": [
+        "vbscript",
+        "windows",
+        "wmi",
+        "battery",
+        "monitoring"
+      ],
+      "dedupe_key": "battery-charge-check",
+      "sha256": "6619a61c9df90aab158977d46e12f9ebeec8d75978c303f41d25f689550d7fd2"
     }
   ]
 }

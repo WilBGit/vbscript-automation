@@ -18,6 +18,12 @@ cscript //nologo .\\scripts\\audit-windows-hosts-file.vbs
 cscript //nologo .\\scripts\\audit-windows-hosts-file.vbs /file:C:\\Temp\\hosts
 ```
 
+`check-windows-battery-charge.vbs` uses Windows Script Host and local WMI to check remaining charge. It exits 1 if any reading is at or below the threshold (default 20%), unknown, or no battery is found.
+
+```text
+cscript //nologo .\scripts\check-windows-battery-charge.vbs 25
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
