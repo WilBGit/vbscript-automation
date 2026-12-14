@@ -24,6 +24,12 @@ cscript //nologo .\\scripts\\audit-windows-hosts-file.vbs /file:C:\\Temp\\hosts
 cscript //nologo .\scripts\check-windows-battery-charge.vbs 25
 ```
 
+`report-windows-tpm-readiness.vbs` reads local TPM specification, enabled, activated, and owned state through WMI. It does not change TPM configuration and requires Windows Script Host.
+
+```text
+cscript //nologo .\scripts\report-windows-tpm-readiness.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

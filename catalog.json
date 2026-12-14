@@ -37,6 +37,23 @@
       ],
       "dedupe_key": "battery-charge-check",
       "sha256": "6619a61c9df90aab158977d46e12f9ebeec8d75978c303f41d25f689550d7fd2"
+    },
+    {
+      "id": "vbs-20261214-001",
+      "slug": "report-windows-tpm-readiness",
+      "title": "Report Windows TPM readiness",
+      "purpose": "Read the local TPM specification version and enabled, activated, and owned state through WMI and emit a read-only readiness report without changing TPM configuration",
+      "script": "scripts/report-windows-tpm-readiness.vbs",
+      "created_at": "2026-12-14",
+      "tags": [
+        "vbscript",
+        "windows",
+        "tpm",
+        "security",
+        "wmi"
+      ],
+      "dedupe_key": "windows-tpm-readiness-report",
+      "sha256": "9c38f04070d7c259696edbde15985dff84087f5a0ec603077cf71ecd939578e4"
     }
   ]
 }
