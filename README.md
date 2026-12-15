@@ -30,6 +30,12 @@ cscript //nologo .\scripts\check-windows-battery-charge.vbs 25
 cscript //nologo .\scripts\report-windows-tpm-readiness.vbs
 ```
 
+`report-windows-shares.vbs` inventories local Windows shares through WMI and reports their names, paths, types, and statuses without changing share configuration. Windows Script Host is required.
+
+```text
+cscript //nologo .\scripts\report-windows-shares.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
