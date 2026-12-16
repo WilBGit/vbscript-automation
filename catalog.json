@@ -65,6 +65,17 @@
       "tags": ["vbscript", "windows", "wmi", "shares", "inventory", "reporting"],
       "dedupe_key": "windows-share-inventory-report",
       "sha256": "d55a621d02283fdbd130512c761b9d7aa2127f387002d4415cd475437bfa3dc0"
+    },
+    {
+      "id": "vbs-20261216-001",
+      "slug": "report-windows-activation-status",
+      "title": "Report Windows activation status",
+      "purpose": "Read Windows SoftwareLicensingProduct status and grace-period metadata through WMI and emit a bounded report without changing licensing settings or exposing product keys",
+      "script": "scripts/report-windows-activation-status.vbs",
+      "created_at": "2026-12-16",
+      "tags": ["vbscript", "windows", "licensing", "activation", "wmi", "reporting"],
+      "dedupe_key": "windows-activation-status-report",
+      "sha256": "d8b9b2deb2392147deca1eb9f1753d172aef6bb1880631ed509814304e77a5a8"
     }
   ]
 }

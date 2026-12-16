@@ -36,6 +36,12 @@ cscript //nologo .\scripts\report-windows-tpm-readiness.vbs
 cscript //nologo .\scripts\report-windows-shares.vbs
 ```
 
+`report-windows-activation-status.vbs` reads local Windows licensing status and grace-period metadata through WMI. It does not change licensing settings or read or emit product keys; Windows Script Host is required.
+
+```text
+cscript //nologo .\scripts\report-windows-activation-status.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
