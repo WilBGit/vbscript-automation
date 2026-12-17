@@ -76,6 +76,17 @@
       "tags": ["vbscript", "windows", "licensing", "activation", "wmi", "reporting"],
       "dedupe_key": "windows-activation-status-report",
       "sha256": "d8b9b2deb2392147deca1eb9f1753d172aef6bb1880631ed509814304e77a5a8"
+    },
+    {
+      "id": "vbs-20261217-001",
+      "slug": "report-windows-restore-points",
+      "title": "Report Windows System Restore points",
+      "purpose": "Read local SystemRestore WMI metadata and report a bounded inventory of restore point sequence numbers, creation times, and event/type codes without creating or removing restore points",
+      "script": "scripts/report-windows-restore-points.vbs",
+      "created_at": "2026-12-17",
+      "tags": ["vbscript", "windows", "restore-points", "system-restore", "wmi", "monitoring", "reporting"],
+      "dedupe_key": "windows-system-restore-point-inventory",
+      "sha256": "727d2020c19b47d99a50c93215c30c15ec421cc0132417a6f08b61f52b5af4a3"
     }
   ]
 }

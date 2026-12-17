@@ -42,6 +42,12 @@ cscript //nologo .\scripts\report-windows-shares.vbs
 cscript //nologo .\scripts\report-windows-activation-status.vbs
 ```
 
+`report-windows-restore-points.vbs` reads a bounded inventory of local System Restore point metadata through WMI. It does not create or remove restore points and requires Windows Script Host.
+
+```text
+cscript //nologo scripts/report-windows-restore-points.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
