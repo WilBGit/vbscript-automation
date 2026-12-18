@@ -48,6 +48,12 @@ cscript //nologo .\scripts\report-windows-activation-status.vbs
 cscript //nologo scripts/report-windows-restore-points.vbs
 ```
 
+`report-windows-pagefile-usage.vbs` reads allocated, current, and peak paging-file usage through local WMI and emits bounded JSON. It does not change virtual-memory settings and requires Windows Script Host.
+
+```text
+cscript //nologo scripts/report-windows-pagefile-usage.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

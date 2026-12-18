@@ -87,6 +87,17 @@
       "tags": ["vbscript", "windows", "restore-points", "system-restore", "wmi", "monitoring", "reporting"],
       "dedupe_key": "windows-system-restore-point-inventory",
       "sha256": "727d2020c19b47d99a50c93215c30c15ec421cc0132417a6f08b61f52b5af4a3"
+    },
+    {
+      "id": "vbs-20261218-001",
+      "slug": "report-windows-pagefile-usage",
+      "title": "Report Windows page-file usage",
+      "purpose": "Read local Windows paging-file allocation, current usage, and peak usage through WMI and emit a bounded JSON report without changing virtual-memory settings",
+      "script": "scripts/report-windows-pagefile-usage.vbs",
+      "created_at": "2026-12-18",
+      "tags": ["vbscript", "windows", "memory", "pagefile", "monitoring", "reporting"],
+      "dedupe_key": "windows-pagefile-usage-report",
+      "sha256": "45682b58f51b1b3ce98afea14265ac77b30bdcaefe0465f637a2308ed8d349ad"
     }
   ]
 }
