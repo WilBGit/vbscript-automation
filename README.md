@@ -54,6 +54,12 @@ cscript //nologo scripts/report-windows-restore-points.vbs
 cscript //nologo scripts/report-windows-pagefile-usage.vbs
 ```
 
+`report-windows-hotfix-status.vbs` inventories local `Win32_QuickFixEngineering` hotfix metadata without changing update settings. It requires Windows Script Host and WMI.
+
+```text
+cscript //nologo scripts/report-windows-hotfix-status.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
