@@ -109,6 +109,17 @@
       "tags": ["vbscript", "windows", "hotfix", "updates", "wmi", "inventory", "reporting"],
       "dedupe_key": "windows-hotfix-inventory-report",
       "sha256": "336f3e0db5e52bcb4d07be155c4d36e4aafcb73e52b58d3f6a6d39802261ed2f"
+    },
+    {
+      "id": "vbs-20261223-001",
+      "slug": "report-windows-bios-metadata",
+      "title": "Report Windows BIOS metadata",
+      "purpose": "Read local Win32_BIOS manufacturer and version metadata and emit bounded JSON without exposing serial numbers or changing firmware",
+      "script": "scripts/report-windows-bios-metadata.vbs",
+      "created_at": "2026-12-23",
+      "tags": ["vbscript", "windows", "bios", "wmi", "inventory", "reporting"],
+      "dedupe_key": "windows-bios-metadata-report",
+      "sha256": "0bd9ff51425eb98379acb812e37d97d31c971ad75d1d6c9f0b461e85af5152aa"
     }
   ]
 }

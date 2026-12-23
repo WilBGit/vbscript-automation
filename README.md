@@ -60,6 +60,12 @@ cscript //nologo scripts/report-windows-pagefile-usage.vbs
 cscript //nologo scripts/report-windows-hotfix-status.vbs
 ```
 
+`report-windows-bios-metadata.vbs` reports local BIOS manufacturer and version metadata through WMI without exposing serial numbers or changing firmware. Windows Script Host is required.
+
+```text
+cscript //nologo scripts/report-windows-bios-metadata.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
