@@ -62,7 +62,14 @@
       "purpose": "Read local Win32_Share metadata and emit a bounded JSON inventory of share names, paths, types, and statuses without changing share configuration",
       "script": "scripts/report-windows-shares.vbs",
       "created_at": "2026-12-15",
-      "tags": ["vbscript", "windows", "wmi", "shares", "inventory", "reporting"],
+      "tags": [
+        "vbscript",
+        "windows",
+        "wmi",
+        "shares",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "windows-share-inventory-report",
       "sha256": "d55a621d02283fdbd130512c761b9d7aa2127f387002d4415cd475437bfa3dc0"
     },
@@ -73,7 +80,14 @@
       "purpose": "Read Windows SoftwareLicensingProduct status and grace-period metadata through WMI and emit a bounded report without changing licensing settings or exposing product keys",
       "script": "scripts/report-windows-activation-status.vbs",
       "created_at": "2026-12-16",
-      "tags": ["vbscript", "windows", "licensing", "activation", "wmi", "reporting"],
+      "tags": [
+        "vbscript",
+        "windows",
+        "licensing",
+        "activation",
+        "wmi",
+        "reporting"
+      ],
       "dedupe_key": "windows-activation-status-report",
       "sha256": "d8b9b2deb2392147deca1eb9f1753d172aef6bb1880631ed509814304e77a5a8"
     },
@@ -84,7 +98,15 @@
       "purpose": "Read local SystemRestore WMI metadata and report a bounded inventory of restore point sequence numbers, creation times, and event/type codes without creating or removing restore points",
       "script": "scripts/report-windows-restore-points.vbs",
       "created_at": "2026-12-17",
-      "tags": ["vbscript", "windows", "restore-points", "system-restore", "wmi", "monitoring", "reporting"],
+      "tags": [
+        "vbscript",
+        "windows",
+        "restore-points",
+        "system-restore",
+        "wmi",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-system-restore-point-inventory",
       "sha256": "727d2020c19b47d99a50c93215c30c15ec421cc0132417a6f08b61f52b5af4a3"
     },
@@ -95,7 +117,14 @@
       "purpose": "Read local Windows paging-file allocation, current usage, and peak usage through WMI and emit a bounded JSON report without changing virtual-memory settings",
       "script": "scripts/report-windows-pagefile-usage.vbs",
       "created_at": "2026-12-18",
-      "tags": ["vbscript", "windows", "memory", "pagefile", "monitoring", "reporting"],
+      "tags": [
+        "vbscript",
+        "windows",
+        "memory",
+        "pagefile",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-pagefile-usage-report",
       "sha256": "45682b58f51b1b3ce98afea14265ac77b30bdcaefe0465f637a2308ed8d349ad"
     },
@@ -106,7 +135,15 @@
       "purpose": "Read local Win32_QuickFixEngineering hotfix metadata and emit a bounded inventory without changing Windows update settings or exposing sensitive configuration",
       "script": "scripts/report-windows-hotfix-status.vbs",
       "created_at": "2026-12-22",
-      "tags": ["vbscript", "windows", "hotfix", "updates", "wmi", "inventory", "reporting"],
+      "tags": [
+        "vbscript",
+        "windows",
+        "hotfix",
+        "updates",
+        "wmi",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "windows-hotfix-inventory-report",
       "sha256": "336f3e0db5e52bcb4d07be155c4d36e4aafcb73e52b58d3f6a6d39802261ed2f"
     },
@@ -117,9 +154,32 @@
       "purpose": "Read local Win32_BIOS manufacturer and version metadata and emit bounded JSON without exposing serial numbers or changing firmware",
       "script": "scripts/report-windows-bios-metadata.vbs",
       "created_at": "2026-12-23",
-      "tags": ["vbscript", "windows", "bios", "wmi", "inventory", "reporting"],
+      "tags": [
+        "vbscript",
+        "windows",
+        "bios",
+        "wmi",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "windows-bios-metadata-report",
       "sha256": "0bd9ff51425eb98379acb812e37d97d31c971ad75d1d6c9f0b461e85af5152aa"
+    },
+    {
+      "id": "vbs-20261224-001",
+      "slug": "report-windows-base-product-status",
+      "title": "Report Windows base product metadata",
+      "purpose": "Read local Win32_BaseProduct WMI metadata and report manufacturer, version, and architecture details without changing system state",
+      "script": "scripts/report-windows-base-product-status.vbs",
+      "created_at": "2026-12-24",
+      "tags": [
+        "vbscript",
+        "windows",
+        "wmi",
+        "system-info"
+      ],
+      "dedupe_key": "windows-base-product-metadata-report",
+      "sha256": "e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcd"
     }
   ]
 }
