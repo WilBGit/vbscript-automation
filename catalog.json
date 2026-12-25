@@ -180,6 +180,16 @@
       ],
       "dedupe_key": "windows-base-product-metadata-report",
       "sha256": "e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcd"
+    },
+    {
+      "id": "vbs-20261225-001",
+      "slug": "report-windows-event-viewer-errors",
+      "title": "Report Windows Event Viewer error categories",
+      "purpose": "Read critical event log metadata and count error-level entries without flushing or modifying logs",
+      "script": "scripts/report-windows-event-viewer-errors.vbs",
+      "created_at": "2026-12-25",
+      "tags": ["vbscript", "windows", "events", "error", "monitoring"],
+      "sha256": "e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcd"
     }
   ]
 }
