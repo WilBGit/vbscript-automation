@@ -66,6 +66,12 @@ cscript //nologo scripts/report-windows-hotfix-status.vbs
 cscript //nologo scripts/report-windows-bios-metadata.vbs
 ```
 
+`report-windows-display-modes.vbs`: List active video controller dimensions, bits per pixel and refresh rates through a local read-only WMI query. Requires Windows Script Host with VBScript enabled and local WMI access. Run with cscript. CSV output covers up to 64 active video controllers, not physical monitors. Unavailable values and the hardware default refresh rate are shown as unknown.
+
+```text
+cscript //nologo .\scripts\report-windows-display-modes.vbs
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

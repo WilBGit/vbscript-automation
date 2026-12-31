@@ -179,7 +179,7 @@
         "system-info"
       ],
       "dedupe_key": "windows-base-product-metadata-report",
-      "sha256": "e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcd"
+      "sha256": "c0b22f471c50323157645dbd870a4cc76ecd23fa35c7cec792d5ba2a83ad1c01"
     },
     {
       "id": "vbs-20261225-001",
@@ -189,7 +189,23 @@
       "script": "scripts/report-windows-event-viewer-errors.vbs",
       "created_at": "2026-12-25",
       "tags": ["vbscript", "windows", "events", "error", "monitoring"],
-      "sha256": "e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcd"
+      "sha256": "7e66fea2a4236db8c37bd3121a48476c84e8693f54b2cc164d3ed283748077f6"
+    },
+    {
+      "id": "vbs-20261230-001",
+      "slug": "report-windows-display-modes",
+      "title": "Report current Windows display modes",
+      "purpose": "List active video controller dimensions, bits per pixel and refresh rates through a local read-only WMI query",
+      "script": "scripts/report-windows-display-modes.vbs",
+      "created_at": "2026-12-30",
+      "tags": [
+        "vbscript",
+        "windows",
+        "display",
+        "wmi"
+      ],
+      "dedupe_key": "windows-video-controller-modes",
+      "sha256": "09a00b42652d628c9b06bc5929f442f8421acfddab85db4ebfdf3a9dedda7852"
     }
   ]
 }
